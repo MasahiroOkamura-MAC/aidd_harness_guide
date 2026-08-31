@@ -1,0 +1,16 @@
+# Local macOS metadata
+.DS_Store
+
+# Local credentials (examples may be committed)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local backups
+*.bak
+*~
