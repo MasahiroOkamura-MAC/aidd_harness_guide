@@ -9,10 +9,10 @@ AI駆動開発で使う、プロジェクト向けルールと文書の雛形集
 2. 対象プロジェクトのルートでAIを起動し、次の指示を渡します。
 3. 不明点への質問に回答し、生成された差分と導入レポートを確認します。
 
-```text
-docs/rules_reference 内のルールファイルを参照にして、このPJに最適なAGENTS.mdと各ルールファイルやMDを生成して。
-最初に docs/rules_reference/README.md と docs/rules_reference/GENERATE.md を読み、その手順で進めて。
-必要な情報がわからない場合は私にヒアリングして。
+```yaml
+以下のリポジトリを使ってルールファイルを最適化して。
+いまAGENTS.mdに書いてあることは引き継いで。
+https://github.com/MasahiroOkamura-MAC/aidd\_harness\_guide
 ```
 
 コピーだけでは導入は完了しません。
